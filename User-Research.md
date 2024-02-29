@@ -52,3 +52,5 @@ Expected outputs include:
 * Graphs and diagrams unrelated to the applied surveys - again, sourced from publicly available studies or analyses.
 
 * Interpretation of results/Descriptive conclusions - this includes trends and patterns, relationships between variables, etc.
+
+## Scheduling activities ##
