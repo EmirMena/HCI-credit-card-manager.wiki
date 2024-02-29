@@ -54,4 +54,20 @@ Expected outputs include:
 * Interpretation of results/Descriptive conclusions - this includes trends and patterns, relationships between variables, etc.
 
 ## Scheduling activities ##
-![Activity map](https://github.com/EmirMena/HCI-credit-card-manager/blob/1st-Delivery/Activity%20map.png)
+![Activity map](https://github.com/EmirMena/HCI-credit-card-manager/blob/1st-Delivery/Activity_Map.png)
+
+| Actividad | Integrante | Relevancia |
+|----------|----------|----------|
+| Formalization of the hypothesis    | Adrián Fonseca   | 3   |
+| Preliminary research    | Emiliano López   | 2 |
+| Analisis of existing market products    | Emiliano López, Adrián Fonseca | 2 |
+| Feasibility analysis    | Mauricio May   | 1  |
+| Social Relevance  document    | Emir Mena  | 3   |
+| Required data and information    | Alejandro Ramayo   | 3  |
+| Development of survey questions    | Emiliano López, Adrián Fonseca   | 2  |
+| Survey depolyment    | Emiliano López, Mauricio May, Alejandro Ramayo  | 2   |
+| Analysys of obtained data    | Emir Mena, Emiliano López   | 3  |
+| Additional information from publicy domain statistics   | Adrián Fonseca  | 2  |
+| User Research document    | Mauricio May | 1  |
+| Primary user profile    | Emiliano López  | 3  |
+| Secondary user profile    | Alejandro Ramayo  | 2  |
