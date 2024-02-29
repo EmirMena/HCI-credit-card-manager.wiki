@@ -56,18 +56,18 @@ Expected outputs include:
 ## Scheduling activities ##
 ![Activity map](https://github.com/EmirMena/HCI-credit-card-manager/blob/1st-Delivery/Activity_Map.png)
 
-| Actividad | Integrante | Relevancia |
-|----------|----------|----------|
-| Formalization of the hypothesis    | Adrián Fonseca   | 3   |
-| Preliminary research    | Emiliano López   | 2 |
-| Analisis of existing market products    | Emiliano López, Adrián Fonseca | 2 |
-| Feasibility analysis    | Mauricio May   | 1  |
-| Social Relevance  document    | Emir Mena  | 3   |
-| Required data and information    | Alejandro Ramayo   | 3  |
-| Development of survey questions    | Emiliano López, Adrián Fonseca   | 2  |
-| Survey depolyment    | Emiliano López, Mauricio May, Alejandro Ramayo  | 2   |
-| Analysys of obtained data    | Emir Mena, Emiliano López   | 3  |
-| Additional information from publicy domain statistics   | Adrián Fonseca  | 2  |
-| User Research document    | Mauricio May | 1  |
-| Primary user profile    | Emiliano López  | 3  |
-| Secondary user profile    | Alejandro Ramayo  | 2  |
+| Activity | Member | Relevance | Hours required
+|----------|----------|----------|----------|
+| Formalization of the hypothesis    | Adrián Fonseca   | 3   | 2 |
+| Preliminary research    | Emiliano López   | 2 | 3 |
+| Analisis of existing market products    | Emiliano López, Adrián Fonseca | 2 | 2 |
+| Feasibility analysis    | Mauricio May   | 1  | 3 |
+| Social Relevance  document    | Emir Mena  | 3   | 2 |
+| Required data and information    | Alejandro Ramayo   | 3  | 3 |
+| Development of survey questions    | Emiliano López, Adrián Fonseca   | 2  | 4 |
+| Survey depolyment    | Emiliano López, Mauricio May, Alejandro Ramayo  | 2   | 16|
+| Analysys of obtained data    | Emir Mena, Emiliano López   | 3  | 3.5 |
+| Additional information from publicy domain statistics   | Adrián Fonseca  | 2  | 3 |
+| User Research document    | Mauricio May | 1  | 2 |
+| Primary user profile    | Emiliano López  | 3  | 2 |
+| Secondary user profile    | Alejandro Ramayo  | 2  | 2 |
