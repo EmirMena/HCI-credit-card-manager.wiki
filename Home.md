@@ -5,7 +5,8 @@
 
 [User Research](https://github.com/EmirMena/HCI-credit-card-manager/wiki/User-Research)
 
-User Modeling
+
+[User Modeling](https://github.com/EmirMena/HCI-credit-card-manager/wiki/User-Modeling)
 
 Product Requirements
 
