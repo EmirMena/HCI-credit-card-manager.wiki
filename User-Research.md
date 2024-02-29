@@ -54,3 +54,4 @@ Expected outputs include:
 * Interpretation of results/Descriptive conclusions - this includes trends and patterns, relationships between variables, etc.
 
 ## Scheduling activities ##
+![Activity map](https://github.com/EmirMena/HCI-credit-card-manager/blob/1st-Delivery/Activity%20map.png)
