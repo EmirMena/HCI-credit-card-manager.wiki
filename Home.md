@@ -14,6 +14,6 @@ It is assumed that credit card organization tools, which include features such a
 
 [User Modeling](https://github.com/EmirMena/HCI-credit-card-manager/wiki/User-Modeling)
 
-[Product Functional & Usability Requirements](https://github.com/EmirMena/HCI-credit-card-manager/wiki/4.-Product-requirements)
+[Product Functional & Usability Requirements](https://github.com/EmirMena/HCI-credit-card-manager/wiki/5.-Functional-&-Usability-Requirements)
 
 Collaborative Work
