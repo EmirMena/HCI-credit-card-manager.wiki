@@ -16,4 +16,5 @@ It is assumed that credit card organization tools, which include features such a
 
 [Product Functional & Usability Requirements](https://github.com/EmirMena/HCI-credit-card-manager/wiki/5.-Functional-&-Usability-Requirements)
 
+[Second Delivery Video] (https://youtu.be/u22n6exrxPY)
 Collaborative Work
